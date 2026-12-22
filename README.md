@@ -1,3 +1,5 @@
+#DEPRECATED: Claude has it's own auditing feature /doctor prompt-audit
+
 # claudit
 
 A Claude Code skill that audits, scores, and improves `CLAUDE.md` files — or generates a starter one from scratch when none exists.
