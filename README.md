@@ -1,4 +1,4 @@
-#DEPRECATED: Claude has it's own auditing feature /doctor prompt-audit
+# DEPRECATED: Claude has it's own auditing feature /doctor prompt-audit
 
 # claudit
 
